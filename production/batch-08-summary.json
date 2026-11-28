@@ -1,0 +1,30 @@
+{
+  "batch": 8,
+  "cumulative": {
+    "D": 400,
+    "S": 400,
+    "unique": 800
+  },
+  "sha256": {
+    "batch-08.jsonl": "f16d51ebfbb4ae4262e2550f927028a549d4f6678606dda056728f0eeda8c119",
+    "batch-08-patch-audit.jsonl": "4bc8e77b168c90deb7cb14d9d9dd4baab34acda786b872ba5fc6c99c98024839"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "test_verdict": 22,
+    "未观察到明确实现测试失败": 11,
+    "exception_in_test_or_reproducer": 39,
+    "diagnostic_output_no_explicit_verdict": 28
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "mapbox_cligj_pr31",
+    "iterative__dvc.1d6ea681.func_pm_remove_cond__9ws17iey"
+  ],
+  "spot_check": "D 在 RS 分隔的 GeoJSON 路径访问空值失败；前面的 FeatureCollection 等输入成功。S 第42条是复现脚本调用不存在的 queue_list，改脚本后才能复现队列删除错误；54 输出 Removed 并显示队列为空。"
+}
