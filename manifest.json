@@ -1,0 +1,222 @@
+[
+  {
+    "source": "D",
+    "index": 1,
+    "task_id": "mewwts_addict_pr130",
+    "messages_sha256": "c33739b8be63f621e5a0b96ba06a28037c29c3f5c260e4af54c854205d261458",
+    "source_row_sha256": "3285c7df8cdf665f09b7fe1b04df90a89bc2348f1fae15bf1c7efdc9df1ab897",
+    "paired": 45,
+    "multi_call_turns": 2,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 3,
+    "task_id": "python-trio_unasync_pr59",
+    "messages_sha256": "c56a57d3bdca6417f178e422d01358f9677bff8c00d0abbc3883761064299064",
+    "source_row_sha256": "6c77d53d81a5e413310ad015fde89794c9520a82837ad927cc80fa795ac9aca2",
+    "paired": 74,
+    "multi_call_turns": 4,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 4,
+    "task_id": "jaraco_path_pr237",
+    "messages_sha256": "073cb77505666833203e20c9d1c6a2f168a95b7c59ffe98c93529dd4d921dcc4",
+    "source_row_sha256": "780005b7860a66b97eca756d0f036eab5a213dfede8c847c2d27680383a2b3ef",
+    "paired": 98,
+    "multi_call_turns": 2,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 5,
+    "task_id": "keis_base58_pr63",
+    "messages_sha256": "d1649815563ffaeb8409803c47b56b1199c6627e2017485887ec1f89897c977e",
+    "source_row_sha256": "8c5424307d04ce2114e96b861a0acfe424b37a419ceef215d572784795b7b376",
+    "paired": 49,
+    "multi_call_turns": 9,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 6,
+    "task_id": "bgreenlee_pygtail_pr64",
+    "messages_sha256": "9cf04747703aaa169764369dd01c4bbd2a0804c46d7f2e1f571bb9196cbb4d37",
+    "source_row_sha256": "3ac14c022d19b478c7f18f2c28011695a423f757a767b4c79cbe40baefa1916b",
+    "paired": 59,
+    "multi_call_turns": 2,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 8,
+    "task_id": "slightlynybbled_engineering_notation_pr26",
+    "messages_sha256": "9d6f1822b183ab13cf87a59c60a952095ec4c43b372c136c82d34821c3f5a384",
+    "source_row_sha256": "a103ee0a8f804680e95508466ca0bfe038318db04a86648c27f7a67d915f2795",
+    "paired": 52,
+    "multi_call_turns": 2,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 12,
+    "task_id": "utapyngo_pytest-unordered_pr19",
+    "messages_sha256": "21b3bb36f6c550bf71871cc1a7ce8cd82197ae56c9a8f065639e5046e537e8c1",
+    "source_row_sha256": "402fffbea6168a995a902fb2957c2c8b9475d2e4088193f0b4a7f509c077b5cd",
+    "paired": 64,
+    "multi_call_turns": 2,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 23,
+    "task_id": "mattrobenolt_python-sourcemap_pr7",
+    "messages_sha256": "06ea8900829f8c938a81be2dac0e50b6e13af1af013cac4f576b70300960c807",
+    "source_row_sha256": "e651cbf949c697d96df33fab27d1011b4360b7cf527156e4d5bd8a267f80cf2b",
+    "paired": 50,
+    "multi_call_turns": 3,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 26,
+    "task_id": "scientific-python_lazy_loader_pr146",
+    "messages_sha256": "aaff43f8da55820f9478e9e32a8fa6e919b1b58b73f5471ff119179a543ad82f",
+    "source_row_sha256": "54f2ad09c0437e3e84476acaeb6e3946298214b31c5d99046873dc37a409e49b",
+    "paired": 55,
+    "multi_call_turns": 5,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "D",
+    "index": 27,
+    "task_id": "tee-ar-ex_trx-python_pr68",
+    "messages_sha256": "511401ff227f8f8fe2213bf612695f385922251e830f08b40bdff5ae14097422",
+    "source_row_sha256": "15ba52274d8642cf91f3ab7ab3cdaa9bec38866f783d2718bfc9f01bb8fa0ab3",
+    "paired": 99,
+    "multi_call_turns": 1,
+    "terminal_without_tool": 0,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 1,
+    "task_id": "marshmallow-code__apispec.8b421526.func_pm_remove_assign__kdkrbg6a",
+    "messages_sha256": "401680e4b3f6644f9db59ff76d7731b8fc9f8f119ac5800c92cbf863bb52a515",
+    "source_row_sha256": "ef243343ed1b979034bbf90d2210a3d44a540938c913dec91db94ec83070b27f",
+    "paired": 20,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 2,
+    "task_id": "mozillazg__python-pinyin.e42dede5.func_pm_remove_assign__vn346ybe",
+    "messages_sha256": "3164b8b07c2a13b2b9113d50cfaff74a28d958a1ed568427460ac0d5e3117673",
+    "source_row_sha256": "8f3522cf02c701bcb7efec1ec2c676d063be24aca3e18922e276cc59c10af14c",
+    "paired": 31,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 3,
+    "task_id": "marshmallow-code__marshmallow.9716fc62.func_pm_class_rm_funcs__e35a2bbx",
+    "messages_sha256": "1067b3771ebca07ee67504d3dfa36e8c496095de4ce1150e7c4689a2f8e325b0",
+    "source_row_sha256": "08ac177f85c88cc40edb28f8c490d64d45307e83c6f7084b93ba3311966506f6",
+    "paired": 23,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 5,
+    "task_id": "tkrajina__gpxpy.09fc46b3.func_pm_ctrl_shuffle__grix6fbc",
+    "messages_sha256": "99e9107bec117002e43b6822b8121bcd924e3563d6a0627a35de49bd29a8f9d7",
+    "source_row_sha256": "a8cb7ff7c3cf4042172706bf5bfb7d6c9975857a49142f1d648b99a93ae6325f",
+    "paired": 17,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 6,
+    "task_id": "sloria__environs.73c372df.func_pm_remove_assign__l35izs7k",
+    "messages_sha256": "99aa4e620855ce6615b4706165b9b0e3bb8e4ffe15d651ebcc4512c9fe10e4d8",
+    "source_row_sha256": "26970a0d786dc8c09fdf98d46ab8057947182b9785c32167daf6f09cabd5c3f1",
+    "paired": 21,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 13,
+    "task_id": "google__textfsm.c31b6007.func_pm_ctrl_shuffle__hjtsbxdc",
+    "messages_sha256": "ac96bcd48bd9f96309ab0d13d423b368806df8ca18ced1e0f4eae88ccaeeb617",
+    "source_row_sha256": "081e251ecac21955b23cff40f7d19f51c1df336a3867b82e1daa39093df62ce6",
+    "paired": 11,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 14,
+    "task_id": "weaveworks__grafanalib.5c3b17ed.func_pm_remove_loop__nopdbhmj",
+    "messages_sha256": "53a3ca0a029e39a583180fd860cdbf541679695ae0e222931e4b862ce7967597",
+    "source_row_sha256": "120d58e11230423f72f42e3b9f26503ccc34c37865cac5699f3c63eaaeff153b",
+    "paired": 16,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 15,
+    "task_id": "Suor__funcy.207a7810.func_pm_remove_assign__n7ae59f0",
+    "messages_sha256": "f8a19cbbcd9d35d28aaf2dc27fb6fe798a1b00a9c79cc02fa9defcad4ce2537a",
+    "source_row_sha256": "f729711b2ceba0e01d69a3aa593fa97e81511594fa53975490d01beb31dbde4d",
+    "paired": 23,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "review_only"
+  },
+  {
+    "source": "S",
+    "index": 32,
+    "task_id": "keleshev__schema.24a30457.func_pm_ctrl_shuffle__t2num235",
+    "messages_sha256": "10577a22ed56323e4b1e8d9b8ea7465f5c797da9720ed367d1bd548ed177f0b6",
+    "source_row_sha256": "b8982aa8ab28b58eaeac577c0c0a48d7412f18c31a4a3c3377c3d4429315a47b",
+    "paired": 17,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  },
+  {
+    "source": "S",
+    "index": 34,
+    "task_id": "pydata__patsy.a5d16484.func_pm_ctrl_shuffle__p93vnmwg",
+    "messages_sha256": "6f8b6cc803461c7c5ff34f50874e83dea4d758b73b2fb7341872e031497c20ee",
+    "source_row_sha256": "c91b0926f2c5ef2711af46237142705f41b816d586454aced6e5a910a39e9c6e",
+    "paired": 18,
+    "multi_call_turns": 0,
+    "terminal_without_tool": 1,
+    "training_status": "candidate"
+  }
+]
