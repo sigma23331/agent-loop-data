@@ -1,0 +1,29 @@
+{
+  "batch": 3,
+  "cumulative": {
+    "D": 150,
+    "S": 150,
+    "unique": 300
+  },
+  "sha256": {
+    "batch-03.jsonl": "8ac9828f7877ff429e767ca6163d7e8b165e8f76928789d8116f4e154d73046f"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "exception_in_test_or_reproducer": 44,
+    "test_verdict": 25,
+    "未观察到明确实现测试失败": 6,
+    "diagnostic_output_no_explicit_verdict": 25
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "capsulecorplab_mindgraph_pr-1",
+    "hukkin__tomli.443a0c1b.func_pm_op_change_const__kq0aa43b"
+  ],
+  "spot_check": "D 字符串渲染多出两个前导空格，25 编辑 graph.py，28 的脚本仍报告另一项格式断言错误。S 的 TOMLDecodeError 构造期间触发 substring not found；前两次复测之间改了复现脚本，不能据此标为已修复。"
+}
