@@ -1,0 +1,35 @@
+{
+  "batch": 10,
+  "cumulative": {
+    "D": 500,
+    "S": 500,
+    "unique": 1000
+  },
+  "sha256": {
+    "batch-10.jsonl": "7688058036b469f4bf686e8e746cfb2e416e96dbf229a705e4d842df83159ba3",
+    "batch-10-patch-audit.jsonl": "d6eb9d4992de5b84465ab0b654b863771d07cbb2bd14056dbccc50baa6add57e",
+    "REPORT.zh.md": "ee0652243371dc9a69296b321323ddd2ecf25d113c69ad902b2b351bcc6ef750",
+    "online.py": "e9e28126be278dfad9b74e8af63a74d87589f7bdcb70eb7d31b1156c0984e6d1",
+    "provenance_audit.py": "ae4127c00fd0320e20257ce3bc1481d9a8f473807d5a7e2b54241b593135b552",
+    "evidence.py": "ad8ce401f35d7c5991862ecc3551bfd21cc21edea1e40f67821d69e12b966695",
+    "verification.tar.gz": "384f6dfaf55ddacf1fb33d77e0df7d7862778071e8eddbf1b10506d559ad1c79"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "exception_in_test_or_reproducer": 48,
+    "未观察到明确实现测试失败": 10,
+    "test_verdict": 17,
+    "diagnostic_output_no_explicit_verdict": 25
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "pjknkda_flake8-datetimez_pr-1",
+    "pylint-dev__astroid.b114f6b5.func_pm_remove_loop__56lapppy"
+  ],
+  "spot_check": "D 第41条显示两个失败（文件路径与 stdin 夹具）；修改测试后第47、53条仍有一个 stdin 用例失败，不能标为全通过。S 首次诊断可解析模块但 HTTPSConnection 和 urlparse 均为 Uninferable；19 修改 manager.py，21 原命令再次执行。"
+}
