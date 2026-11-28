@@ -1,0 +1,29 @@
+{
+  "batch": 2,
+  "cumulative": {
+    "D": 100,
+    "S": 100,
+    "unique": 200
+  },
+  "sha256": {
+    "batch-02.jsonl": "26bf8b87f3dae555168ec502a1abec3870f2e6f3412bf4bdd486ff40645c39d2"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "test_verdict": 22,
+    "exception_in_test_or_reproducer": 48,
+    "未观察到明确实现测试失败": 7,
+    "diagnostic_output_no_explicit_verdict": 23
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "asottile_covdefaults_pr63",
+    "pylint-dev__astroid.b114f6b5.func_pm_remove_assign__07n9cz9h"
+  ],
+  "spot_check": "D 报错位于自写检查对插件私有字段 _configurers 的访问，不能算 coverage_init 实现失败。S 第14条在 raw_building.py 引用未定义 signature，第18条同命令返回函数参数。"
+}
