@@ -1,0 +1,30 @@
+{
+  "batch": 9,
+  "cumulative": {
+    "D": 450,
+    "S": 450,
+    "unique": 900
+  },
+  "sha256": {
+    "batch-09.jsonl": "dc2be03fbb7aced543777e7a7b46cd0a9fea45b1890df8c3b302ba01d0ed7195",
+    "batch-09-patch-audit.jsonl": "c68b95f58b5ba90a2b649f1e8b5a6383d3b926d64e2fb208105bf91e0ca19ad3"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "test_verdict": 20,
+    "exception_in_test_or_reproducer": 41,
+    "未观察到明确实现测试失败": 12,
+    "diagnostic_output_no_explicit_verdict": 27
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "n-takumasa_py-janaf_pr16",
+    "agronholm__exceptiongroup.0b4f4937.func_pm_op_swap__pyissygc"
+  ],
+  "spot_check": "D 的 NameError 在自写脚本，第91条打印 ALL CHECKS PASSED。S 复现脚本故意触发 NameError 和 AttributeError 来检查格式；初始缺少拼写建议，修复后第44条显示 Did you mean: 'append'?。异常本身不是修复目标。"
+}
