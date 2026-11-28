@@ -1,0 +1,30 @@
+{
+  "batch": 6,
+  "cumulative": {
+    "D": 300,
+    "S": 300,
+    "unique": 600
+  },
+  "sha256": {
+    "batch-06.jsonl": "2e620b325d57a1a6c5a64b553d72ba9e0c2468e4ce897473e20163dd1b614478",
+    "batch-06-patch-audit.jsonl": "e7c12eb24cc2db2071eb495d95936cccd573f6640a7edb79db5e2498ddd82624"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "exception_in_test_or_reproducer": 52,
+    "未观察到明确实现测试失败": 12,
+    "test_verdict": 15,
+    "diagnostic_output_no_explicit_verdict": 21
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "hashedin_jinjasql_pr24",
+    "buriy__python-readability.40256f40.func_pm_op_change__b1q3e0b7"
+  ],
+  "spot_check": "D 的 myfilter 未定义来自自写的独立 Jinja 探索脚本，不是 jinjasql 实现验收失败。S 源码把字符串与 kind 相除触发异常，编辑 readability.py 后同命令返回 body 元素。"
+}
