@@ -1,0 +1,30 @@
+{
+  "batch": 7,
+  "cumulative": {
+    "D": 350,
+    "S": 350,
+    "unique": 700
+  },
+  "sha256": {
+    "batch-07.jsonl": "39cc939eede7ab4010464a9cf8d23117886b906caabe93e7daf790178638efe5",
+    "batch-07-patch-audit.jsonl": "4cfb63f14cb0a43d18a592cf056cddc137bcd2065282b9d19e72cdbff2faa8f2"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "exception_in_test_or_reproducer": 49,
+    "test_verdict": 21,
+    "未观察到明确实现测试失败": 8,
+    "diagnostic_output_no_explicit_verdict": 22
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "jsbronder_asyncio-dgram_pr14",
+    "pydicom__pydicom.7d361b3d.func_pm_op_break_chains__3k714u96"
+  ],
+  "spot_check": "D 的公开 API 与核心功能探针均打印通过，无明确失败。S 第20条在测试脚本中构造超出 Python timezone 范围的偏移量，属夹具问题；24 才观察到实现输出 +0624，修复后28为预期 +3000。"
+}
