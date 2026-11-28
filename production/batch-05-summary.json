@@ -1,0 +1,38 @@
+{
+  "batch": 5,
+  "cumulative": {
+    "D": 250,
+    "S": 250,
+    "unique": 500
+  },
+  "sha256": {
+    "batch-05.jsonl": "01bffc5926cc40db5ee01a31ccf9d6c806b11b0eacfd3dd7d0c0c144a8cd9367",
+    "README.production.md": "7ed917149283655d9d447528b0265883cf63c5b555d82cc09a911d875c7853b3",
+    "feedback.py": "5a78ce3f50934e2b8d20669958ee6075c16f1dda5a0d3f50fa1a48f887b4cf57",
+    "patch_audit.py": "45c7767c4b0924474ee6419f5e123f0f2b25179f8fa0128c5707754bf52ebb30",
+    "textfsm-observed-result.txt": "0cd3cc9f260bc07105eab7d08d39ba7e52006bd6081e455c9986bc9dd4df9edd",
+    "batch-01-patch-audit.jsonl": "6008536233f1823ee7f3675270a111d6fce8c91ed3eda1ba2b105f9cb06061df",
+    "batch-02-patch-audit.jsonl": "efc00dc924d0720de6d05265dd56a3246f778a1844a680eff0137b84183ca448",
+    "batch-03-patch-audit.jsonl": "44a79e07a604cdf5de6e2d46ae5e1509381a604431a652de3829154f447b2ad7",
+    "batch-04-patch-audit.jsonl": "69f5400cb93d8241bca6328155326888af813a1a2d78a4095d480c2ea328922e",
+    "batch-05-patch-audit.jsonl": "9a6b60ec5d65395414f2f26f1acd8d71011f4ec4976e721505c36844bb660693"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "未观察到明确实现测试失败": 10,
+    "exception_in_test_or_reproducer": 47,
+    "test_verdict": 21,
+    "diagnostic_output_no_explicit_verdict": 22
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "etuzon_python-nrt-pytest-soft-asserts_pr21",
+    "mahmoud__glom.fb3c4e76.func_pm_remove_assign__dkikiptf"
+  ],
+  "spot_check": "D 第37条是预期捕获的 AssertionError，复核后修正检测，第43条才是成员名改写导致的 AttributeError，44 修改后原命令越过该错误。S 工具输出同时包含 Invoke 语义错误和调试脚本 NameError，同命令复测仍报告 TypeError。"
+}

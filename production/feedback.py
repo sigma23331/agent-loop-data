@@ -47,6 +47,8 @@ def annotate(ms,repo,source):
         diagnostic_run=bool(re.search(r'reproduc|verify|pytest|unittest|test_\w+\.py|assert |# [Tt]est',cmd))
         m=re.search(r'(?m)^FAILED [^\n]{1,220}|^AssertionError\b[^\n]{0,220}|^E\s+assert [^\n]{1,190}|^(?:FAIL(?:ED)?[: ]|[✗✘])[^\n]{1,190}',t)
         err=re.search(r'(?m)^(?:[\w.]+Error|[\w.]+Exception): [^\n]{1,200}',t) if 'Traceback (most recent call last)' in t else None
+        if m and "Traceback" not in t and m[0].strip().startswith("AssertionError raised"):
+            m=None
         if not (m or err):
             if diagnostic is None and re.search('reproduce',line) and t:diagnostic=idx
             continue
