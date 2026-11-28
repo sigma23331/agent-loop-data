@@ -1,0 +1,29 @@
+{
+  "batch": 4,
+  "cumulative": {
+    "D": 200,
+    "S": 200,
+    "unique": 400
+  },
+  "sha256": {
+    "batch-04.jsonl": "7862d66fec60290d2d9d98176a5950b679cf954adaa05089cf7b49a4f0988192"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "exception_in_test_or_reproducer": 46,
+    "test_verdict": 21,
+    "未观察到明确实现测试失败": 8,
+    "diagnostic_output_no_explicit_verdict": 25
+  },
+  "execution": {
+    "not_rerun": 100
+  },
+  "review_task_ids": [
+    "datamade_probablepeople_pr7",
+    "tox-dev__pipdeptree.c31b6418.func_pm_ctrl_invert_if__zxdv4kz3"
+  ],
+  "spot_check": "D 的多人姓名用例在 tag 中触发 ValueError，早先 pycrfsuite 版本和 parserator 导入错误另列。S 最初误用字符串构造 DistPackage 属复现脚本问题；改脚本后才进入渲染器断言。"
+}
