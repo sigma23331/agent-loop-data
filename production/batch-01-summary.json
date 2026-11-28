@@ -1,0 +1,43 @@
+{
+  "batch": 1,
+  "cumulative": {
+    "D": 50,
+    "S": 50,
+    "unique": 100
+  },
+  "sha256": {
+    "batch-01.jsonl": "42afcee471c14461a13ff81f99d17c2d708530033055f3378a80a92a1e4ffe79",
+    "README.production.md": "82a38dbcd0e3f701d361e1332e898a06c076ef234599f3347fc399696882864a",
+    "sources.json": "158434119c03ee48e3c36ddc8a05f8191d8b41e89fbc2c7e8ad47cf3d448e9da",
+    "common.py": "572d465a4ab16f4e5655eb72f034505bc8e911c66ebc184f8b0accfc61734fae",
+    "restore.py": "303585cec867174d0a3148eb9f2614180aac91a1ac66be1077a0148d468e4d85",
+    "feedback.py": "6b05dfb09eb80d5c6d2cd2f59953e9a8f94b9e2371896624f382d5e5b035f0f7",
+    "exclusions.txt": "6cc498028287845a35721889942e6a7370d1c713044425846e850461a0c5f41b",
+    "selection-extra.txt": "58a372c7ef5804bce7329e593b858e09c1d3574edf48f2dccdd97356be6da115",
+    "base58-result.txt": "50ca166fc5cc175c664227add9a98da7f621060b982be2a825d371333277b9b0",
+    "representative.py": "522927095d5175bae7cb226b0ad4a6e02994f06dc8799766d21ed535f3b084cc"
+  },
+  "source_counts": {
+    "D": 50,
+    "S": 50
+  },
+  "feedback_counts": {
+    "test_harness": 1,
+    "implementation": 12,
+    "exception_in_test_or_reproducer": 36,
+    "未观察到明确实现测试失败": 7,
+    "test_verdict": 19,
+    "implementation_output": 3,
+    "diagnostic_output_no_explicit_verdict": 22
+  },
+  "execution": {
+    "not_rerun": 98,
+    "representative_test_replay_see_report": 1,
+    "container_start_failed_ENOSPC": 1
+  },
+  "review_task_ids": [
+    "adamchainz_django-cors-headers_pr451",
+    "cloudpipe__cloudpickle.6220b0ce.func_pm_op_swap__cif6nxws"
+  ],
+  "spot_check": "D 的第36条消息为 check_settings 自测 AssertionError，第46条打印全套通过；S 从 TypeError 变为针对写模式文件的 PicklingError，同命令已复跑。"
+}

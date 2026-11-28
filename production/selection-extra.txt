@@ -1,0 +1,2 @@
+funcy|unidecode|pathspec|sixpack|schedule.master|hack|auth|secretsmanager|2fa|saml|csrf|password|srtp|sigkit|bioc$|cromwell|drf-recaptcha|motile|genetic|genom|\\bvirus|nanogen|py3xui|massaction|ground-station|flask-shell2http|cve|safety$|bleach$|drug_named|discordbot|cog-creators|image.stegan|sphinx|python-box|decouple|pysnooper|pygdbmi|crypto|discord|flask-principal|aamva|cs61|xv6|unittest.parametrize
+Ambiguous repository leaf names removed: python binary dot mae hack_ip
